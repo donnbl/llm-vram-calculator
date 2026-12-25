@@ -2,7 +2,7 @@
 
 Deterministic Python CLI for sizing GPU VRAM, Grouped-Query Attention (GQA) KV-cache memory, and approximate decode speed (`tokens/sec`) before downloading open-weight models or buying hardware.
 
-**[Try the Interactive Web Calculator (62+ Models × 28 GPUs & Macs) → VRAMMeter.com](https://vrammeter.com/)**
+**[Try the Interactive Web Calculator (64+ Models × 28 GPUs & Macs) → VRAMMeter.com](https://vrammeter.com/)**
 
 ## Formula
 
@@ -36,12 +36,14 @@ python vram_calc.py --params 32.8 --layers 64 --kv-heads 8 --head-dim 128 --gpu 
 ## Useful Links
 
 - **Live Web Calculator:** [https://vrammeter.com/](https://vrammeter.com/)
-- **Head-to-Head GPU Comparisons (24 Matchups):** [https://vrammeter.com/compare/](https://vrammeter.com/compare/)
-  - [RTX 5090 vs RTX 4090 for Local LLMs](https://vrammeter.com/compare/rtx-5090-vs-rtx-4090/)
-  - [Mac Studio M4 Max vs RTX 5090](https://vrammeter.com/compare/rtx-5090-vs-mac-studio-m4-max-128gb/)
-  - [Dual RTX 3090 vs RTX 5090](https://vrammeter.com/compare/rtx-5090-vs-dual-rtx-3090/)
+- **Head-to-Head GPU Comparisons:** [https://vrammeter.com/compare/](https://vrammeter.com/compare/)
+  - [RTX 5080 vs RTX 4090 for Local LLMs](https://vrammeter.com/compare/rtx-5080-vs-rtx-4090-for-local-llm/)
+  - [Dual RTX 3090 vs RTX 5090 for AI](https://vrammeter.com/compare/dual-rtx-3090-vs-rtx-5090-for-ai/)
+  - [Mac Mini M4 Pro 48GB vs RTX 4090](https://vrammeter.com/compare/mac-mini-m4-pro-48gb-vs-rtx-4090/)
+  - [Best Budget GPU Under $500](https://vrammeter.com/compare/best-budget-gpu-for-local-llm-under-500/)
 - **Qwen4-35B-A3B VRAM Deep-Dive:** [https://vrammeter.com/guides/qwen4-35b-a3b-vram-and-best-gpu/](https://vrammeter.com/guides/qwen4-35b-a3b-vram-and-best-gpu/)
-- **Ready Docker Compose & Modelfile Setup Kit:** [https://vrammeter.com/pro-kit/](https://vrammeter.com/pro-kit/)
+- **Fresh Breakout Model Calcs:** [HY4-1-Flash](https://vrammeter.com/model/hy4-1-flash/) | [Ling-3-3-Flash](https://vrammeter.com/model/ling-3-3-flash/)
+- **Ready Docker Compose & Modelfile Setup Kit ($14 Instant ZIP):** [Info & Preview](https://vrammeter.com/pro-kit/) | [Instant Checkout (Stripe)](https://buy.stripe.com/8x2bJ15mS5RrewR5uh97G0h)
 
 ## License
 
